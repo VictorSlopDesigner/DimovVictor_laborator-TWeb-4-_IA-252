@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>oOo secret</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-clicker">
+
+    <div class="header">
+        <h1 class="title">can you tell I ran out of ideas</h1>
+    </div>
+
+    <div class="clicker-layout">
+
+        <!-- Left: Upgrades -->
+        <div class="upgrade-panel">
+            <h3 class="upgrade-title">UPGRADES</h3>
+            <div id="upgrade-list"></div>
+        </div>
+
+        <!-- Center: Clicker -->
+        <div class="content-box clicker-box">
+            <div class="clicker-stats">
+                <span>clicks: <b id="score">0</b></span>
+                <span>per second: <b id="cps-display">0</b></span>
+                <span>best: <b id="personal-best">0</b></span>
+            </div>
+
+            <div class="clicker-area">
+                <img src="secret.png" id="clicker-img" alt="click me" draggable="false">
+            </div>
+
+            <div class="clicker-multiplier" id="multiplier-display"></div>
+        </div>
+
+        <!-- Right: Stats -->
+        <div class="upgrade-panel">
+            <h3 class="upgrade-title">STATS</h3>
+            <div class="stats-list">
+                <p>Total clicks<br><b id="stat-total">0</b></p>
+                <p>Auto-clickers<br><b id="stat-auto">0</b></p>
+                <p>Multiplier<br><b id="stat-multi">x1</b></p>
+            </div>
+            <hr style="border-color:#ccc; margin: 15px 0;">
+            <div style="font-size:12px; color:#888;">
+                Playing as:<br><b id="player-name-display">loading...</b>
+            </div>
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin: 10px 0 30px 0;">
+        <a href="frontpage.html" style="color:#1a1a8c; font-weight:bold; text-decoration:underline;">Back to Home</a>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
